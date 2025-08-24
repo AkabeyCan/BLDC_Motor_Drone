@@ -1,0 +1,8 @@
+# MATLAB autosave and temp files
+*.asv
+*.m~
+
+# Generated data and figures
+*.mat
+saved_data_*.txt
+processed_dataset/
